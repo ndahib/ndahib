@@ -52,7 +52,7 @@ Here are some ideas to get you started:
 
 ## 🔔 𝙼𝚢 𝙻𝚊𝚝𝚎𝚜𝚝 𝙶𝚒𝚝𝙷𝚞𝚋 𝙰𝚌𝚝𝚒𝚟𝚒𝚝𝚢
 <!--START_SECTION:activity-->
-5. 💪 Creating new branch [#0](https://github.com/hael-mou/ft_transcendence/tree/TournamentsBranch) in [hael-mou/ft_transcendence](https://github.com/hael-mou/ft_transcendence)
+5. 💪 Starting new Project [#0]
 <!--END_SECTION:activity-->
 
 <!--
