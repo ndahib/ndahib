@@ -1,114 +1,51 @@
-# ⛩️ نسمية ذهيب | Nassima Dahib
+# Nassima Dahib
 
-> *"The sharpest blade is forged through patience."*
+> *Discipline over motivation.*
 
-```python
-class Nassima:
-    role = "Full Stack Developer"
-    stack = ["Django", "React"]
-    coding_since = "January 2025"
+Full Stack Developer • Django • React
 
-    currently = {
-        "project": "Inception of Things",
-        "school": "42 Network",
-        "partner": "hale-mou"
-    }
+Currently building **Inception of Things** at **42 Network** with **hale-mou**.
 
-    values = [
-        "Discipline",
-        "Craftsmanship",
-        "Continuous Learning",
-        "Faith",
-        "Clean Code"
-    ]
+---
+
+### About
+
+I'm a full stack developer working primarily with **Django** and **React** since **January 2025**.
+
+I enjoy designing backend systems, building clean user interfaces, and learning cloud-native technologies. Lately, my focus has been on **Docker**, **Kubernetes**, and infrastructure through the **Inception of Things** project.
+
+Outside of programming, I appreciate Japanese art and history, minimalist design, and I'm always looking for ways to write simpler, more maintainable code.
+
+---
+
+### Tech
+
+```text
+Backend     Django • DRF • Python
+Frontend    React • JavaScript • HTML • CSS
+Database    PostgreSQL
+DevOps      Docker • Kubernetes • Nginx • Linux
+Tools       Git • Bash
 ```
 
 ---
 
-## ⚔️ The Way of the Developer
+### Current Focus
 
-Like a samurai sharpening their blade every day, I believe great software comes from consistency, discipline, and attention to detail—not shortcuts.
-
-My journey is guided by:
-
-* 🐍 Building elegant backends with **Django**
-* ⚛️ Crafting interactive interfaces with **React**
-* ☁️ Exploring **Cloud**, **Docker**, and **Kubernetes**
-* 📖 Learning something new every day
-* 🌙 Striving to keep my work aligned with my values and faith
+* Building **Inception of Things**
+* Learning Kubernetes and cloud infrastructure
+* Improving software architecture skills
+* Contributing to team projects at 42
 
 ---
 
-## 🏯 Current Mission
+### Principles
 
-```
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+* Write code that is easy to understand.
+* Keep learning.
+* Build things that last.
+* Stay humble.
 
-Mission:
-    Inception of Things
-
-Companion:
-    hale-mou
-
-Training:
-    Kubernetes
-    Docker
-    Networking
-    Infrastructure
-
-Goal:
-    Master cloud-native systems.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
+> "Allah loves that when one of you does a job, they perfect it."
 
 ---
-
-## 🌸 Principles
-
-> "Seek excellence in every commit."
-
-* 🌿 Write code with intention.
-* ⚡ Keep solutions simple.
-* 🤝 Build with respect.
-* 📚 Never stop learning.
-* 🕌 Remember that knowledge is a blessing and integrity matters.
-
----
-
-## ⚒️ Weapons of Choice
-
-```
-Backend     ⚔ Django • DRF • Python
-
-Frontend    ⚛ React • JavaScript
-
-Database    🗄 PostgreSQL
-
-DevOps      🐳 Docker • ☸ Kubernetes • Nginx • Linux
-
-Tools       Git • Bash • VS Code
-```
-
----
-
-## 🍃 Beyond Code
-
-When I'm away from the keyboard, you'll probably find me:
-
-* 🏯 Reading about samurai history and Japanese culture
-* 📖 Learning new technologies
-* ☕ Enjoying quiet moments with coffee and a good problem to solve
-* 🌍 Exploring cultures and languages
-
----
-
-<div align="center">
-
-### 「一期一会」
-
-*Every project is a chance to become a better developer.*
-
-**السلام عليكم ورحمة الله وبركاته**
-
-</div>
