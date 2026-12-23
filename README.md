@@ -18,7 +18,7 @@ I'm a full stack developer specializing in backend systems and infrastructure. S
 
 I focus on designing robust backend architectures, crafting intuitive user interfaces, and learning cloud-native technologies. I value clean code, thoughtful design, and continuous improvement—both in software and in myself.
 
-Currently building **Inception of Things** at **42 Network** with **hale-mou**.
+Currently building **Snow Crash** at **42 Network**.
 
 ---
 
